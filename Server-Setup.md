@@ -1,5 +1,5 @@
-Setup
-=====
+Server Setup
+============
 
 This document describes how to setup a Gimle project, and some of the design choises that is made. This document assumes the setup is done on the latest version of ubuntu os. Although is is not required by any means, it is recommended to create a virtual machine and install a fresh copy of ubuntu server there. Set the vm up as you like, disk size, network config, etc. For the OS install, default settings will work just fine. You might end up installing more packages than you will need for your project. All is included here for convenience.
 
