@@ -73,6 +73,14 @@ Create a folder for web development
 mkdir -p ~/gimle/sites
 ```
 
+Install Oracle Java
+-------------------
+```bash
+add-apt-repository ppa:webupd8team/java
+apt-get update
+apt-get install oracle-java8-installer
+```
+
 Install php7.1 and dependencies
 -------------------------------
 
