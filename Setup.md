@@ -5,6 +5,8 @@ This document describes how to setup a Gimle project, and some of the design cho
 
 Replace yourusername with your actual username in the code below.
 
+Why so complicated to install, most other sites will run on basically anything! Well there is a coupple of reasons for that. There is so much good stuff out there that people have made, so utilizing them sounds like a good idea. The design choice was made to use these libraries instead for trying to reimplement this in php. If there is better packages out there, or if new stuff comes to exist, these dependencies will probably change. For the server setup parts of it, there is many different ways to set it up, and the system should support a wide variety of setups. The one way documented here is just a default to make development easy.
+
 Dependencies
 ------------
 
@@ -75,6 +77,8 @@ mkdir -p ~/gimle/sites
 
 Install Oracle Java
 -------------------
+Some of the other dependencies are written in Java, so a java install is required for them to work.
+
 ```bash
 add-apt-repository ppa:webupd8team/java
 apt-get update
